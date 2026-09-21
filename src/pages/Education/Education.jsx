@@ -64,7 +64,7 @@ const EducationSection = () => {
       school: "Oriental Institute of Science and Technology",
       mascot: "🎓",
       year: "2023 - Present",
-      achievements: ["CGPA: 7.2/10", "3rd Year Student", "Tech Enthusiast"],
+      achievements: ["CGPA: 7.2/10", "4th Year Student", "Tech Enthusiast"],
       skills: ["Data Structures", "Algorithms", "OOP", "DBMS", "Web Development", "React"],
       description:
         "Currently pursuing Computer Science Engineering with specialization in AI & ML, focusing on modern technologies and software development.",

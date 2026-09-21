@@ -13,47 +13,84 @@ import {
 
 const projects = [
   {
-    title: "ADCART - E-commerce Website",
-    description: "A fully responsive e-commerce platform built with HTML, CSS, and JavaScript. Users can browse products, add to cart, and view order summaries. Focused on creating a smooth and interactive shopping experience.",
-    link: ecommerceImg,
-    color: "#5196fd",
-    githubLink: "https://github.com/Anshul0804/ADCART",
-    liveLink: "https://anshul0804.github.io/ADCART/",
-    technologies: ["HTML5", "CSS3", "JavaScript", "Responsive Design"],
-    category: "Frontend",
-    status: "Completed",
-    features: ["Product Browsing", "Shopping Cart", "Order Summary", "Responsive Design"],
-    duration: "1 month",
-    complexity: "Intermediate"
-  },
-  {
-    title: "Weather App with API",
-    description: "A dynamic weather application that fetches real-time weather data from an API. Users can search for cities and view current weather conditions. Developed using HTML, CSS, and JavaScript with a focus on responsive design.",
-    link: weatherImg,
-    color: "#8f89ff",
-    githubLink: "https://github.com/Anshul0804/Weather-app",
-    liveLink: "https://anshul0804.github.io/Weather-app/",
-    technologies: ["JavaScript", "HTML5", "CSS3", "RESTful APIs"],
-    category: "Frontend",
-    status: "Completed",
-    features: ["Real-time Data", "City Search", "Weather Display", "Dynamic UI"],
-    duration: "3 weeks",
-    complexity: "Beginner"
-  },
-  {
-    title: "Portfolio Website - DSA Tracker",
-    description: "Personal portfolio showcasing my skills and projects, integrated with a DSA tracking system to monitor progress in problem-solving. Built with HTML, CSS, and JavaScript for a clean and interactive user experience.",
+    title: "ResumeAI - AI Resume Analyzer & Job Matcher",
+    description:
+      "An AI-powered full-stack platform for resume analysis, ATS scoring, skill identification, job matching, and personalized career suggestions.",
     link: portfolioImg,
-    color: "#0d9488",
-    githubLink: "https://github.com/Anshul0804/DSA-tracker",
-    liveLink: "https://anshul0804.github.io/DSA-tracker/",
-    technologies: ["HTML5", "CSS3", "JavaScript", "Responsive Design"],
-    category: "Frontend",
+    color: "#5196fd",
+    githubLink: "https://github.com/Anshul0804/ResumeAI",
+    liveLink: "https://resume-ai-pi-ecru.vercel.app",
+    technologies: [
+      "Spring Boot",
+      "React.js",
+      "MySQL",
+      "Gemini API",
+      "Docker",
+      "JWT",
+    ],
+    category: "Full Stack",
     status: "Completed",
-    features: ["Portfolio Display", "DSA Tracking", "Responsive Design", "Interactive UI"],
-    duration: "2 weeks",
-    complexity: "Beginner"
-  }
+    features: [
+      "ATS Resume Analysis",
+      "Job Matching",
+      "AI Suggestions",
+      "JWT Authentication",
+    ],
+    duration: "2 months",
+    complexity: "Advanced",
+  },
+  {
+    title: "Iternar AI - AI-Powered Travel Planner",
+    description:
+      "An AI-powered travel planning platform that generates personalized day-wise itineraries, destinations, activities, and travel recommendations.",
+    link: ecommerceImg,
+    color: "#8f89ff",
+    githubLink: "https://github.com/Anshul0804/ITENAR-AI",
+    liveLink:
+      "https://itenar-lubbfec00-anshul-dubeys-projects-e5f41992.vercel.app/",
+    technologies: [
+      "Spring Boot",
+      "React.js",
+      "MySQL",
+      "Gemini API",
+    ],
+    category: "AI / Full Stack",
+    status: "Completed",
+    features: [
+      "AI Itinerary Generation",
+      "Travel Recommendations",
+      "REST APIs",
+      "Responsive UI",
+    ],
+    duration: "2 months",
+    complexity: "Advanced",
+  },
+  {
+    title: "Appointy - Doctor Appointment Booking System",
+    description:
+      "A full-stack doctor appointment platform for managing doctors, patients, availability, appointments, and booking workflows.",
+    link: weatherImg,
+    color: "#0d9488",
+    githubLink: "https://github.com/Anshul0804/Appointy",
+    liveLink: "https://appointy-alpha.vercel.app",
+    technologies: [
+      "Spring Boot",
+      "React.js",
+      "MongoDB",
+      "Spring Security",
+      "JWT",
+    ],
+    category: "Full Stack",
+    status: "Completed",
+    features: [
+      "Appointment Booking",
+      "Doctor Management",
+      "JWT Authentication",
+      "Slot Validation",
+    ],
+    duration: "2 months",
+    complexity: "Advanced",
+  },
 ];
 
 export default function Projects() {

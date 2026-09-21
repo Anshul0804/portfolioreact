@@ -42,35 +42,38 @@ const GridBackground = () => {
 
 export default function Hero() {
   const words = [
-    "Frontend Developer & React Enthusiast",
-    "Computer Science Student",
-    "Problem Solver & Continuous Learner",
-    "Seeking Frontend Developer Internship",
-  ];
+  "Java Full Stack Developer",
+  "Spring Boot & React Developer",
+  "AI-Powered Application Builder",
+  "Problem Solver & DSA Enthusiast",
+];
 
   const [code] = useState(`
 const profile = {
     name: 'Anshul Dubey',
-    title: 'Frontend Developer | CS Student | Problem Solver',
-    education: 'B.Tech Computer Science (CGPA: 7.2/10)',
+    title: 'Java Full Stack Developer | AI Enthusiast',
+    education: 'B.Tech AI & Machine Learning',
     skills: [
-        'React', 'JavaScript', 'HTML5', 'CSS3',
-        'Java', 'Data Structures', 'Algorithms', 'OOP',
-        'DBMS', 'Git', 'GitHub', 'RESTful APIs'
+        'Java', 'Spring Boot', 'React.js', 'MySQL',
+        'Spring Security', 'REST APIs', 'JWT',
+        'Docker', 'DSA', 'AI Integration'
     ],
-    hardWorker: true,
-    quickLearner: true,
+    projects: [
+        'ResumeAI',
+        'Iternar AI',
+        'Appointy'
+    ],
+    dsaProblems: 300,
     problemSolver: true,
-    leetCodeProblems: 250,
+    continuousLearner: true,
     hireable: function() {
         return (
-            this.hardWorker &&
             this.problemSolver &&
             this.skills.length >= 5
         );
     }
 };
-  `);
+`);
 
   // Function to handle resume download
   const handleDownloadResume = () => {
@@ -192,7 +195,7 @@ const profile = {
               <div className="inline-flex items-center gap-2 px-3 sm:px-4 py-2 rounded-full bg-gray-800/50 backdrop-blur-sm border border-gray-700/50 mb-6 sm:mb-8 animate__animated animate__fadeInDown animate__delay-1s">
                 <div className="w-2 h-2 rounded-full bg-blue-400 animate-pulse"></div>
                 <span className="text-gray-300 text-xs sm:text-sm font-medium">
-                  Welcome to my portfolio
+                  Java Full Stack Developer • AI & ML
                 </span>
               </div>
 
@@ -225,9 +228,9 @@ const profile = {
               {/* Description */}
               <div className="relative mb-8 sm:mb-12 max-w-xl">
                 <p className="text-base sm:text-xl text-gray-300/90 leading-relaxed">
-                  Motivated CS student specializing in React development 🚀 | 
-                  Solved 250+ LeetCode problems 💻 | Passionate about creating 
-                  user-friendly web applications ✨
+                  Java Full Stack Developer focused on building practical web applications
+using Java, Spring Boot, React.js, MySQL and AI technologies 🚀 |
+Solved 300+ DSA problems 💻 | Always learning and building ✨
                 </p>
               </div>
 
@@ -276,17 +279,17 @@ const profile = {
               {/* Floating badges */}
               <div className="hidden lg:block absolute left-[5.5rem] top-[2.3rem] animate-float-slow">
                 <div className="px-4 py-2 rounded-lg bg-purple-500/10 backdrop-blur-sm border border-purple-500/20 text-purple-400">
-                  <i className="fas fa-code"></i>&nbsp;&nbsp;React Developer
+                  <i className="fas fa-code"></i>&nbsp;&nbsp;Java Full Stack
                 </div>
               </div>
               <div className="hidden lg:block absolute right-10 top-20 animate-float">
                 <div className="px-4 py-2 rounded-lg bg-blue-500/10 backdrop-blur-sm border border-blue-500/20 text-blue-400">
-                  <i className="fas fa-graduation-cap"></i>&nbsp;&nbsp;CS Student
+                  <i className="fas fa-graduation-cap"></i>&nbsp;&nbsp;AI & ML Student
                 </div>
               </div>
               <div className="hidden lg:block absolute top-[17rem] left-[70%] transform -translate-x-1/2 animate-float">
                 <div className="px-4 py-2 rounded-lg bg-amber-500/10 backdrop-blur-sm border border-amber-500/20 text-amber-400">
-                  <i className="fas fa-lightbulb"></i>&nbsp;&nbsp;Problem Solver
+                  <i className="fas fa-lightbulb"></i>&nbsp;&nbsp;AI Projects
                 </div>
               </div>
             </div>

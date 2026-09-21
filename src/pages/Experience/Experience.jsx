@@ -147,47 +147,96 @@ const ExperienceSection = () => {
   const sectionRef = useRef(null);
 
   const experiences = [
-    {
-      icon: GraduationCap,
-      title: "B.Tech CSE-AIML",
-      company: "Oriental Institute of Science and Technology",
-      period: "2023 - Present",
-      description: "Pursuing Computer Science Engineering with specialization in AI & ML. Maintaining strong academic performance while building practical software development skills.",
-      status: "current",
-      skills: ["Data Structures", "Algorithms", "OOP", "DBMS", "Web Development", "React"],
-      achievements: ["CGPA: 7.2/10", "3rd Year Student", "Active Learner"]
-    },
-    {
-      icon: Code2,
-      title: "Frontend Developer Projects",
-      company: "Personal Portfolio & Applications",
-      period: "2023 - Present",
-      description: "Developed multiple responsive web applications including e-commerce platforms, weather apps, and portfolio websites using modern frontend technologies.",
-      status: "project",
-      skills: ["React.js", "JavaScript", "HTML5", "CSS3", "Responsive Design", "REST APIs"],
-      achievements: ["3+ Completed Projects", "Live Demos Available", "Modern UI/UX"]
-    },
-    {
-      icon: Users,
-      title: "DSA Problem Solver",
-      company: "Competitive Programming Practice",
-      period: "2023 - Present",
-      description: "Consistently practicing data structures and algorithms to enhance problem-solving skills and prepare for technical interviews and coding challenges.",
-      status: "achievement",
-      skills: ["Problem Solving", "Algorithms", "Data Structures", "Time Complexity"],
-      achievements: ["100+ Problems Solved", "Regular Practice", "Skill Development"]
-    },
-    {
-      icon: BookOpen,
-      title: "Full-Stack Development",
-      company: "Continuous Learning Path",
-      period: "2024 - Present",
-      description: "Expanding technical expertise by learning backend technologies and full-stack development to become a versatile software developer.",
-      status: "learning",
-      skills: ["Node.js", "MongoDB", "Express.js", "System Design", "Backend Development"],
-      achievements: ["Backend Fundamentals", "Database Knowledge", "Full-Stack Goals"]
-    }
-  ];
+  {
+    icon: GraduationCap,
+    title: "B.Tech AI & Machine Learning",
+    company: "Oriental Institute of Science and Technology",
+    period: "2023 - Present",
+    description:
+      "Pursuing B.Tech in Artificial Intelligence & Machine Learning while building a strong foundation in Java, Data Structures, DBMS, and full-stack development.",
+    status: "current",
+    skills: [
+      "Java",
+      "DSA",
+      "OOP",
+      "DBMS",
+      "SQL",
+      "AI & ML",
+    ],
+    achievements: [
+      "CGPA: 7.2/10",
+      "300+ DSA Problems",
+      "Full-Stack Development",
+    ],
+  },
+
+  {
+    icon: Rocket,
+    title: "ResumeAI",
+    company: "AI-Powered Resume Analyzer & Job Matcher",
+    period: "2026",
+    description:
+      "Built a full-stack AI-powered platform for resume analysis, ATS scoring, skill identification, job matching, and personalized career suggestions.",
+    status: "project",
+    skills: [
+      "Spring Boot",
+      "React.js",
+      "MySQL",
+      "Gemini API",
+      "JWT",
+      "Docker",
+    ],
+    achievements: [
+      "ATS Resume Analysis",
+      "AI Job Matching",
+      "Dockerized Application",
+    ],
+  },
+
+  {
+    icon: Sparkles,
+    title: "Iternar AI",
+    company: "AI-Powered Travel Planner",
+    period: "2026",
+    description:
+      "Developed an AI-powered travel planning platform that generates personalized day-wise itineraries, destinations, activities, and travel recommendations.",
+    status: "project",
+    skills: [
+      "Spring Boot",
+      "React.js",
+      "MySQL",
+      "Gemini API",
+      "REST APIs",
+    ],
+    achievements: [
+      "AI Itinerary Generation",
+      "Personalized Recommendations",
+      "Full-Stack Application",
+    ],
+  },
+
+  {
+    icon: Users,
+    title: "Appointy",
+    company: "Doctor Appointment Booking System",
+    period: "2026",
+    description:
+      "Developed a full-stack doctor appointment platform for managing doctors, patients, availability, appointments, and secure booking workflows.",
+    status: "project",
+    skills: [
+      "Spring Boot",
+      "React.js",
+      "MongoDB",
+      "Spring Security",
+      "JWT",
+    ],
+    achievements: [
+      "Appointment Booking",
+      "JWT Authentication",
+      "Role-Based Access",
+    ],
+  },
+];
 
   useEffect(() => {
     let interval;

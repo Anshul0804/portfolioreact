@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { 
   Code2, Database, Cpu, Layout, Rocket, Zap, 
   Star, Target, TrendingUp, Sparkles, Circle,
-  GitBranch, Server, Palette, Smartphone
+  GitBranch, Server, Palette, Smartphone, Layers
 } from "lucide-react";
 import { FaReact, FaGitAlt, FaNodeJs } from "react-icons/fa";
 import { 
@@ -170,66 +170,146 @@ const SkillsSection = () => {
   const sectionRef = useRef(null);
 
   const skillCategories = [
-    {
-      icon: Code2,
-      title: "Programming Languages",
-      subtitle: "Core languages & fundamentals",
-      gradient: "from-blue-500 to-cyan-500",
-      averageLevel: 85,
-      skills: [
-        { name: "JavaScript (ES6+)", icon: <SiJavascript className="text-[#F7DF1E]" />, level: 90 },
-     
-        { name: "Java", icon: <Code2 className="text-[#007396]" />, level: 80 },
-        { name: "HTML5", icon: <SiHtml5 className="text-[#E34F26]" />, level: 95 },
-        { name: "CSS3", icon: <SiCss3 className="text-[#1572B6]" />, level: 90 },
-      ],
-    },
-    {
-      icon: Layout,
-      title: "Frontend Development",
-      subtitle: "Modern frameworks & libraries",
-      gradient: "from-green-500 to-emerald-500",
-      averageLevel: 88,
-      skills: [
-        { name: "React.js", icon: <FaReact className="text-[#61DAFB]" />, level: 92 },
-      
-        { name: "Tailwind CSS", icon: <SiTailwindcss className="text-[#06B6D4]" />, level: 95 },
-        { name: "Vite", icon: <SiVite className="text-[#646CFF]" />, level: 85 },
-        { name: "Responsive Design", icon: <Smartphone className="text-[#38B2AC]" />, level: 90 },
-       
-      ],
-    },
-    {
-      icon: Server,
-      title: "Backend & Databases",
-      subtitle: "Server-side technologies",
-      gradient: "from-purple-500 to-pink-500",
-      averageLevel: 78,
-      skills: [
-        { name: "Node.js", icon: <FaNodeJs className="text-[#339933]" />, level: 85 },
-        { name: "Express.js", icon: <SiExpress className="text-white" />, level: 80 },
-        { name: "MongoDB", icon: <SiMongodb className="text-[#47A248]" />, level: 75 },
-        { name: "RESTful APIs", icon: <Code2 className="text-[#FF6C37]" />, level: 85 },
-     
-        
-      ],
-    },
-    {
-      icon: Cpu,
-      title: "Tools & Concepts",
-      subtitle: "Development ecosystem",
-      gradient: "from-orange-500 to-red-500",
-      averageLevel: 82,
-      skills: [
-        { name: "Git & GitHub", icon: <FaGitAlt className="text-[#F05032]" />, level: 90 },
-        { name: "VS Code", icon: <TbBrandVscode className="text-[#007ACC]" />, level: 95 },
-        { name: "Vercel", icon: <SiVercel className="text-white" />, level: 80 },
-        { name: "Data Structures", icon: <Cpu className="text-[#9CA3AF]" />, level: 85 },
-        { name: "Algorithms", icon: <Cpu className="text-[#F59E0B]" />, level: 80 },
-        { name: "OOP & Design Patterns", icon: <Cpu className="text-[#7C4DFF]" />, level: 75 },
-      ],
-    },
-  ];
+  {
+    icon: Code2,
+    title: "Programming Languages",
+    subtitle: "Core languages & fundamentals",
+    gradient: "from-blue-500 to-cyan-500",
+    averageLevel: 82,
+    skills: [
+      {
+        name: "Java",
+        icon: <Code2 className="text-[#007396]" />,
+        level: 85,
+      },
+      {
+        name: "JavaScript (ES6+)",
+        icon: <SiJavascript className="text-[#F7DF1E]" />,
+        level: 90,
+      },
+      {
+        name: "SQL",
+        icon: <Database className="text-[#4479A1]" />,
+        level: 85,
+      },
+      {
+        name: "HTML5",
+        icon: <SiHtml5 className="text-[#E34F26]" />,
+        level: 95,
+      },
+      {
+        name: "CSS3",
+        icon: <SiCss3 className="text-[#1572B6]" />,
+        level: 90,
+      },
+    ],
+  },
+
+  {
+    icon: Layout,
+    title: "Frontend Development",
+    subtitle: "Modern UI & frontend technologies",
+    gradient: "from-green-500 to-emerald-500",
+    averageLevel: 88,
+    skills: [
+      {
+        name: "React.js",
+        icon: <FaReact className="text-[#61DAFB]" />,
+        level: 92,
+      },
+      {
+        name: "Tailwind CSS",
+        icon: <SiTailwindcss className="text-[#06B6D4]" />,
+        level: 90,
+      },
+      {
+        name: "Vite",
+        icon: <SiVite className="text-[#646CFF]" />,
+        level: 85,
+      },
+      {
+        name: "Responsive Design",
+        icon: <Smartphone className="text-[#38B2AC]" />,
+        level: 90,
+      },
+    ],
+  },
+
+  {
+    icon: Server,
+    title: "Backend & Database",
+    subtitle: "Java backend & data technologies",
+    gradient: "from-purple-500 to-pink-500",
+    averageLevel: 82,
+    skills: [
+      {
+        name: "Spring Boot",
+        icon: <Server className="text-[#6DB33F]" />,
+        level: 85,
+      },
+      {
+        name: "Spring Security",
+        icon: <Code2 className="text-[#6DB33F]" />,
+        level: 80,
+      },
+      {
+        name: "REST APIs",
+        icon: <Code2 className="text-[#FF6C37]" />,
+        level: 88,
+      },
+      {
+        name: "MySQL",
+        icon: <Database className="text-[#4479A1]" />,
+        level: 85,
+      },
+      {
+        name: "Hibernate / JPA",
+        icon: <Database className="text-[#59666C]" />,
+        level: 80,
+      },
+    ],
+  },
+
+  {
+    icon: Cpu,
+    title: "Tools & Core Concepts",
+    subtitle: "Development tools & CS fundamentals",
+    gradient: "from-orange-500 to-red-500",
+    averageLevel: 82,
+    skills: [
+      {
+        name: "Git & GitHub",
+        icon: <FaGitAlt className="text-[#F05032]" />,
+        level: 90,
+      },
+      {
+        name: "Docker",
+        icon: <Server className="text-[#2496ED]" />,
+        level: 80,
+      },
+      {
+        name: "Docker Compose",
+        icon: <Layers className="text-[#2496ED]" />,
+        level: 80,
+      },
+      {
+        name: "Data Structures",
+        icon: <Cpu className="text-[#9CA3AF]" />,
+        level: 85,
+      },
+      {
+        name: "OOP",
+        icon: <Code2 className="text-[#7C4DFF]" />,
+        level: 85,
+      },
+      {
+        name: "DBMS & SQL",
+        icon: <Database className="text-[#4479A1]" />,
+        level: 85,
+      },
+    ],
+  },
+];
 
   const handleMouseMove = (e) => {
     if (sectionRef.current) {
@@ -306,9 +386,9 @@ const SkillsSection = () => {
           <div className="inline-grid grid-cols-2 md:grid-cols-4 gap-8 p-6 rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10">
             {[
               { label: "Technologies", value: "15+", icon: Rocket },
-              { label: "Projects", value: "10+", icon: Target },
-              { label: "LeetCode", value: "250+", icon: TrendingUp },
-              { label: "Experience", value: "1+ Years", icon: Star },
+              { label: "Projects", value: "5+", icon: Target },
+              { label: "LeetCode", value: "300+", icon: TrendingUp },
+              { label: "FullStack", value: "JAVA(SpringBoot)", icon: Star },
             ].map((stat, index) => (
               <div key={index} className="text-center">
                 <stat.icon className="w-8 h-8 text-cyan-400 mx-auto mb-2" />

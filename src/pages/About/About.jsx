@@ -11,18 +11,18 @@ export default function About() {
   const containerRef = useRef(null);
 
   const stats = [
-    { icon: Code2, label: "Projects Completed", value: "10+" },
-    { icon: Award, label: "DSA Problems", value: "250+" },
-    { icon: GraduationCap, label: "Current CGPA", value: "7.2/10" },
-    { icon: Calendar, label: "Learning", value: "2+ Years" }
-  ];
+  { icon: Code2, label: "Projects Completed", value: "5+" },
+  { icon: Award, label: "DSA Problems", value: "300+" },
+  { icon: GraduationCap, label: "Current CGPA", value: "7.2/10" },
+  { icon: Calendar, label: "Full Stack", value: "Java" }
+];
 
   const interests = [
-    { icon: Rocket, text: "Frontend Development" },
-    { icon: Target, text: "Problem Solving" },
-    { icon: Users, text: "Web Technologies" },
-    { icon: Lightbulb, text: "Creative Solutions" }
-  ];
+  { icon: Rocket, text: "Java Full Stack Development" },
+  { icon: Target, text: "Data Structures & Algorithms" },
+  { icon: Users, text: "AI-Powered Applications" },
+  { icon: Lightbulb, text: "Problem Solving" }
+];
 
   return (
     <>
@@ -82,13 +82,13 @@ export default function About() {
             
             <h2 className="text-5xl md:text-7xl font-bold mb-6">
               <span className="bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-600 bg-clip-text text-transparent">
-                Passionate Developer
+                Java Full Stack Developer
               </span>
             </h2>
             
             <p className="text-gray-300 text-lg max-w-3xl mx-auto leading-relaxed">
-              Transforming ideas into innovative web solutions with modern technologies 
-              and a focus on exceptional user experiences.
+              Building scalable full-stack applications using Java, Spring Boot, React.js,
+and modern AI technologies with a focus on clean and practical solutions.
             </p>
           </motion.div>
 
@@ -179,16 +179,16 @@ export default function About() {
                 <div className="space-y-4 text-gray-300 leading-relaxed">
                   <p className="flex items-start gap-3">
                     <Rocket className="w-5 h-5 text-cyan-400 mt-1 flex-shrink-0" />
-                    A motivated third-year Computer Science student specializing in modern 
-                    frontend development. Passionate about creating responsive, user-friendly 
-                    web applications using HTML, CSS, JavaScript, and React.
+                    A B.Tech student specializing in Artificial Intelligence & Machine Learning,
+with a strong focus on Java Full Stack Development. I build full-stack
+applications using Java, Spring Boot, React.js, MySQL, and REST APIs.
                   </p>
                   
                   <p className="flex items-start gap-3">
                     <Target className="w-5 h-5 text-blue-400 mt-1 flex-shrink-0" />
-                    Actively building projects and improving problem-solving skills through 
-                    consistent practice. Currently learning backend technologies and system 
-                    design to become a full-stack developer.
+                    Actively building real-world projects such as ResumeAI, Iternar AI, and
+Appointy while strengthening my problem-solving skills through consistent
+Data Structures & Algorithms practice.
                   </p>
                 </div>
               </div>
@@ -222,9 +222,12 @@ export default function About() {
                 <div className="bg-gradient-to-r from-cyan-500/10 to-blue-500/10 border-l-4 border-cyan-400 rounded-2xl p-6">
                   <Quote className="w-8 h-8 text-cyan-400 mb-4" />
                   <p className="text-gray-300 italic leading-relaxed">
-                    I'm a dedicated learner currently expanding my skills into backend development 
-                    with Node.js and MongoDB to grow as a full-stack developer. Seeking opportunities 
-                    to contribute to collaborative teams while gaining professional experience.
+                    <p className="text-gray-300 italic leading-relaxed">
+  I'm passionate about building practical software solutions and continuously
+  improving my skills in Java, Spring Boot, React.js, databases, and AI
+  integration. Currently focused on becoming a strong Java Full Stack Developer
+  through real-world projects and consistent DSA practice.
+</p>
                   </p>
                   
                   <div className="mt-6 flex items-center gap-3">
@@ -233,7 +236,7 @@ export default function About() {
                     </div>
                     <div>
                       <div className="font-semibold text-white">Anshul Dubey</div>
-                      <div className="text-sm text-gray-400">B.Tech CSE AIML • CGPA: 7.2/10</div>
+                      <div className="text-sm text-gray-400">B.Tech AI & ML • Java Full Stack Developer</div>
                     </div>
                   </div>
                 </div>
